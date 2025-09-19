@@ -1,0 +1,23 @@
+# Ebauche de la future table Film
+# A faire: ajouter les clés, normaliser les durées
+
+Film,Année,Durée
+Casino Royale,2006,2h26
+Spectre,2015,148 mn
+Knives Out,2019,
+Dr No,1962,,
+Diamonds Are Forever,1971,
+The Name of The Rose,1986,2H10
+A Fish Called Wanda,1988,
+Halloween II,1981,
+L'Ours,1988,1h36
+The Man Who Knew Too Much,1956,2H
+The Man Who Knew Too Much,1934,1H15
+Papillon,1973,
+The Great Escape,1963,
+Bullit,1968,
+12 Years a Slave,2013,
+Widows,2018,
+Per un pugno di dollari,1964,1H39,
+Unforgiven,1992,2H10,
+Richard Jewell,2019,121 mn,

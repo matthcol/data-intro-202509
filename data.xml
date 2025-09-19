@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='utf-8'?>
+<data>
+  <row>
+    <Acteur>Daniel Craig</Acteur>
+    <Date_naissance_A>22 mars 1968</Date_naissance_A>
+    <Role>James Bond</Role>
+    <Film>Casino Royale</Film>
+    <Annee>2006</Annee>
+    <Duree>2h26</Duree>
+    <Realisateur>Martin Campbell</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Daniel Craig</Acteur>
+    <Date_naissance_A>22 mars 1968</Date_naissance_A>
+    <Role>James Bond</Role>
+    <Film>Spectre</Film>
+    <Annee>2015</Annee>
+    <Duree>148 mn</Duree>
+    <Realisateur>Sam Mendes</Realisateur>
+    <Date_naissance_R>1er août 1965</Date_naissance_R>
+  </row>
+  <row>
+    <Acteur>Daniel Craig</Acteur>
+    <Date_naissance_A>22 mars 1968</Date_naissance_A>
+    <Role>Benoit Leblanc</Role>
+    <Film>Knives Out</Film>
+    <Annee>2019</Annee>
+    <Duree/>
+    <Realisateur>Rian Johnson</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Sean Connery</Acteur>
+    <Date_naissance_A>25 août 1930</Date_naissance_A>
+    <Role>James Bond</Role>
+    <Film>Dr No</Film>
+    <Annee>1962</Annee>
+    <Duree/>
+    <Realisateur/>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Sean Connery</Acteur>
+    <Date_naissance_A>25 août 1930</Date_naissance_A>
+    <Role>James Bond</Role>
+    <Film>Diamonds Are Forever</Film>
+    <Annee>1971</Annee>
+    <Duree/>
+    <Realisateur/>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Sean Connery</Acteur>
+    <Date_naissance_A>25 août 1930</Date_naissance_A>
+    <Role>William of Baskerville</Role>
+    <Film>The Name of The Rose</Film>
+    <Annee>1986</Annee>
+    <Duree>2H10</Duree>
+    <Realisateur>Jean-Jacques Annaud</Realisateur>
+    <Date_naissance_R>1 octobre 1943</Date_naissance_R>
+  </row>
+  <row>
+    <Acteur>Christoph Waltz</Acteur>
+    <Date_naissance_A/>
+    <Role>Blofeld</Role>
+    <Film>Spectre</Film>
+    <Annee>2015</Annee>
+    <Duree>148 mn</Duree>
+    <Realisateur>Sam Mendes</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Léa Seydoux</Acteur>
+    <Date_naissance_A/>
+    <Role>Madeleine</Role>
+    <Film>Spectre</Film>
+    <Annee>2015</Annee>
+    <Duree>148 mn</Duree>
+    <Realisateur>Sam Mendes</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Ralph Fiennes</Acteur>
+    <Date_naissance_A/>
+    <Role>M</Role>
+    <Film>Spectre</Film>
+    <Annee>2015</Annee>
+    <Duree>148 mn</Duree>
+    <Realisateur>Sam Mendes</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Jamie Lee Curtis</Acteur>
+    <Date_naissance_A/>
+    <Role>Linda Drysdale</Role>
+    <Film>Knives Out</Film>
+    <Annee>2019</Annee>
+    <Duree/>
+    <Realisateur>Rian Johnson</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Jamie Lee Curtis</Acteur>
+    <Date_naissance_A>22/11/1958</Date_naissance_A>
+    <Role>Wanda</Role>
+    <Film>A Fish Called Wanda</Film>
+    <Annee>1988</Annee>
+    <Duree/>
+    <Realisateur>Charles Chrichton</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Jamie Lee Curtis</Acteur>
+    <Date_naissance_A>22/11/1958</Date_naissance_A>
+    <Role>Laurie Strode</Role>
+    <Film>Halloween II</Film>
+    <Annee>1981</Annee>
+    <Duree/>
+    <Realisateur/>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur/>
+    <Date_naissance_A/>
+    <Role/>
+    <Film>L'Ours</Film>
+    <Annee>1988</Annee>
+    <Duree>1h36</Duree>
+    <Realisateur>Jean-Jacques Annaud</Realisateur>
+    <Date_naissance_R>1 octobre 1943</Date_naissance_R>
+  </row>
+  <row>
+    <Acteur>James Stewart</Acteur>
+    <Date_naissance_A/>
+    <Role/>
+    <Film>The Man Who Knew Too Much</Film>
+    <Annee>1956</Annee>
+    <Duree>2H</Duree>
+    <Realisateur>Alfred Hitchcock</Realisateur>
+    <Date_naissance_R>13 août 1899</Date_naissance_R>
+  </row>
+  <row>
+    <Acteur/>
+    <Date_naissance_A/>
+    <Role/>
+    <Film>The Man Who Knew Too Much</Film>
+    <Annee>1934</Annee>
+    <Duree>1H15</Duree>
+    <Realisateur>Alfred Hitchcock</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Steve McQueen</Acteur>
+    <Date_naissance_A>24 mars 1930</Date_naissance_A>
+    <Role>Henri 'Papillon' Charriere</Role>
+    <Film>Papillon</Film>
+    <Annee>1973</Annee>
+    <Duree/>
+    <Realisateur/>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Steve McQueen</Acteur>
+    <Date_naissance_A>24 mars 1930</Date_naissance_A>
+    <Role>Hilts 'The Cooler King'</Role>
+    <Film>The Great Escape</Film>
+    <Annee>1963</Annee>
+    <Duree/>
+    <Realisateur/>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur>Steve McQueen</Acteur>
+    <Date_naissance_A>24 mars 1930</Date_naissance_A>
+    <Role>Det. Lt. Frank Bullitt</Role>
+    <Film>Bullit</Film>
+    <Annee>1968</Annee>
+    <Duree/>
+    <Realisateur/>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur/>
+    <Date_naissance_A/>
+    <Role/>
+    <Film>12 Years a Slave</Film>
+    <Annee>2013</Annee>
+    <Duree/>
+    <Realisateur>Steve McQueen</Realisateur>
+    <Date_naissance_R>9 octobre 1969</Date_naissance_R>
+  </row>
+  <row>
+    <Acteur/>
+    <Date_naissance_A/>
+    <Role/>
+    <Film>Widows</Film>
+    <Annee>2018</Annee>
+    <Duree/>
+    <Realisateur>Steve McQueen</Realisateur>
+    <Date_naissance_R>9 octobre 1969</Date_naissance_R>
+  </row>
+  <row>
+    <Acteur>Clint Eastwood</Acteur>
+    <Date_naissance_A>31 mai 1930</Date_naissance_A>
+    <Role>Joe</Role>
+    <Film>Per un pugno di dollari</Film>
+    <Annee>1964</Annee>
+    <Duree>1H39</Duree>
+    <Realisateur>Sergio Leone</Realisateur>
+    <Date_naissance_R>3 janvier 1929</Date_naissance_R>
+  </row>
+  <row>
+    <Acteur>Clint Eastwood</Acteur>
+    <Date_naissance_A>31 mai 1930</Date_naissance_A>
+    <Role>Bill Munny</Role>
+    <Film>Unforgiven</Film>
+    <Annee>1992</Annee>
+    <Duree>2H10</Duree>
+    <Realisateur>Clint Eastwood</Realisateur>
+    <Date_naissance_R/>
+  </row>
+  <row>
+    <Acteur/>
+    <Date_naissance_A/>
+    <Role/>
+    <Film>Richard Jewell</Film>
+    <Annee>2019</Annee>
+    <Duree>121 mn</Duree>
+    <Realisateur>Clint Eastwood</Realisateur>
+    <Date_naissance_R/>
+  </row>
+</data>

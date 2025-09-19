@@ -1,0 +1,320 @@
+{
+   "Films": [
+        {
+         "Film":"Casino Royale",
+         "Ann\u00e9e":2006,
+         "Dur\u00e9e":"2h26",
+         "Acteurs": [
+            {
+               "Nom": "Daniel Craig",
+               "R\u00f4le":"James Bond"
+            }
+         ],
+         "R\u00e9alisateur": {
+            "Nom": "Martin Campbell"
+         }
+      },
+      {
+         "Film":"Spectre",
+         "Ann\u00e9e":2015,
+         "Dur\u00e9e":"148 mn",
+         "Acteurs": [
+            {
+               "Nom": "Daniel Craig",
+               "R\u00f4le":"James Bond"
+            },
+            {
+               "Nom": "Christoph Waltz",
+               "R\u00f4le":"Blofeld"
+            },
+            {
+               "Nom":"L\u00e9a Seydoux",
+               "R\u00f4le":"Madeleine"
+            },
+            {
+               "Nom":"Ralph Fiennes",
+               "R\u00f4le":"M"
+            }
+         ],
+         "R\u00e9alisateur": {
+            "Nom": "Sam Mendes"
+         }
+      },
+      { 
+         "Film":"Knives Out",
+         "Ann\u00e9e":2019,
+         "Dur\u00e9e":null,
+         "Acteurs": [
+            {
+               "Nom": "Daniel Craig",
+               "R\u00f4le":"Benoit Leblanc"
+            },
+            {
+               "Nom":"Jamie Lee Curtis",
+               "R\u00f4le":"Linda Drysdale"
+            }
+         ],
+         "R\u00e9alisateur": {
+            "Nom":"Rian Johnson"
+         }
+      },
+      {
+         "Film":"Dr No",
+         "Ann\u00e9e":1962,
+         "Dur\u00e9e":null,
+         "Acteurs": [
+            {
+               "Nom":"Sean Connery",
+               "R\u00f4le":"James Bond"
+            }
+         ],
+         "R\u00e9alisateur":null
+      },
+      {
+         "Film":"Diamonds Are Forever",
+         "Ann\u00e9e":1971,
+         "Dur\u00e9e":null,
+         "Acteurs": [
+            {
+               "Nom":"Sean Connery",
+               "R\u00f4le":"James Bond"
+            }
+         ],
+         "R\u00e9alisateur":null
+      },
+      {
+         "Film":"The Name of The Rose",
+         "Ann\u00e9e":1986,
+         "Dur\u00e9e":"2H10",
+         "Acteurs": [
+            {
+               "Nom":"Sean Connery",
+               "R\u00f4le":"William of Baskerville"
+            }
+         ],
+         "R\u00e9alisateur":{
+            "Nom":"Jean-Jacques Annaud"
+         }
+      },  
+      {
+         "Film":"A Fish Called Wanda",
+         "Ann\u00e9e":1988,
+         "Dur\u00e9e":null,
+         "Acteurs": [
+            {
+               "Nom": "Jamie Lee Curtis",
+               "R\u00f4le":"Wanda"
+            }
+         ],
+         "R\u00e9alisateur":{
+            "Nom": "Charles Chrichton"
+         }
+      },
+      {
+         "Film":"Halloween II",
+         "Ann\u00e9e":1981,
+         "Dur\u00e9e":null,
+         "Acteurs": [
+            {
+               "Nom": "Jamie Lee Curtis",
+               "R\u00f4le":"Laurie Strode"
+            }],
+         "R\u00e9alisateur":null
+      },
+      {
+         "Film":"L'Ours",
+         "Ann\u00e9e":1988,
+         "Dur\u00e9e":"1h36",
+         "Acteurs": [],
+          "R\u00e9alisateur":{
+            "Nom":"Jean-Jacques Annaud"
+         }
+      },
+      {
+        
+         "Film":"The Man Who Knew Too Much",
+         "Ann\u00e9e":1956,
+         "Dur\u00e9e":"2H",
+         "Acteurs": [
+            {
+               "Nom": "Acteur":"James Stewart",
+         "Date de naissance (A)":null,
+         "R\u00f4le":null,
+            }
+         ],
+         "R\u00e9alisateur": {
+               "Nom":"Alfred Hitchcock"
+         }
+      },
+      {
+         "Film":"The Man Who Knew Too Much",
+         "Ann\u00e9e":1934,
+         "Dur\u00e9e":"1H15",
+         "Acteurs": [],
+         "R\u00e9alisateur": {
+               "Nom":"Alfred Hitchcock"
+         }
+      },
+      {
+         "Film":"Papillon",
+         "Ann\u00e9e":1973,
+         "Dur\u00e9e":null,
+         "Acteurs": [
+            {
+               "Nom":"Steve McQueen",
+               "R\u00f4le":"Henri 'Papillon' Charriere"
+            }
+         ],
+         "R\u00e9alisateur":null
+      },
+      {
+         "Film":"The Great Escape",
+         "Ann\u00e9e":1963,
+         "Dur\u00e9e":null,
+         "Acteurs": [
+            {
+               "Nom":"Steve McQueen",
+               "R\u00f4le":"Hilts 'The Cooler King'"
+            }
+         ],
+         "R\u00e9alisateur":null
+      },
+      {
+         "Film":"Bullit",
+         "Ann\u00e9e":1968,
+         "Dur\u00e9e":null,
+         "Acteurs": [
+            {
+               "Nom": "Steve McQueen",
+               "R\u00f4le":"Det. Lt. Frank Bullitt"
+            }
+         ],
+         "R\u00e9alisateur":null
+      },
+      {
+         "Film":"12 Years a Slave",
+         "Ann\u00e9e":2013,
+         "Dur\u00e9e":null,
+         "Acteurs": [],
+         "R\u00e9alisateur":{
+            "Nom":"Steve McQueen"
+         }
+      },
+      {
+         "Film":"Widows",
+         "Ann\u00e9e":2018,
+         "Dur\u00e9e":null,
+         "Acteurs": [],
+         "R\u00e9alisateur":{
+            "Nom":"Steve McQueen"
+         }
+      },
+      {
+         "Film":"Per un pugno di dollari",
+         "Ann\u00e9e":1964,
+         "Dur\u00e9e":"1H39",
+         "Acteurs": [
+            {
+               "Nom":"Clint Eastwood",
+               "R\u00f4le":"Joe"
+            }
+         ],
+         "R\u00e9alisateur":{
+            "Nom":"Sergio Leone"
+         }
+      },
+      {
+         "Film":"Unforgiven",
+         "Ann\u00e9e":1992,
+         "Dur\u00e9e":"2H10",
+         "Acteurs": [
+            {
+               "Nom":"Clint Eastwood",
+               "R\u00f4le":"Bill Munny"
+            }
+         ],
+         "R\u00e9alisateur":{
+            "Nom":"Clint Eastwood"
+         }
+      },
+      {
+         "Film":"Richard Jewell",
+         "Ann\u00e9e":2019,
+         "Dur\u00e9e":"121 mn",
+         "Acteurs": [],
+         "R\u00e9alisateur":{
+            "Nom":"Clint Eastwood"
+         }
+      }
+   ],
+   "Persons": [
+      {
+         "Nom":"Daniel Craig",
+         "Date de naissance":"22 mars 1968"
+      },
+      {
+         "Nom":"Martin Campbell",
+         "Date de naissance":null
+      },
+      {
+
+         "Nom":"Sam Mendes",
+         "Date de naissance":"1er ao\u00fbt 1965"
+      },
+      {
+         "Nom":"Rian Johnson",
+         "Date de naissance":null
+      },
+      {
+         "Nom":"Sean Connery",
+         "Date de naissance":"25 ao\u00fbt 1930"
+      },
+      {
+         "Nom":"Jean-Jacques Annaud",
+         "Date de naissance":"1 octobre 1943"
+      },
+      {
+         "Nom":"Christoph Waltz",
+         "Date de naissance":null,
+      },
+      {
+         "Nom":"L\u00e9a Seydoux",
+         "Date de naissance":null
+      },
+      {
+         "Nom":"Ralph Fiennes",
+         "Date de naissance":null
+      },
+      {
+         "Nom":"Jamie Lee Curtis",
+         "Date de naissance":null
+      },
+      {
+         "Nom":"Charles Chrichton",
+         "Date de naissance (R)":null
+      },
+      {
+         "Nom":"James Stewart",
+         "Date de naissance":null
+      },{
+         "Nom":"Alfred Hitchcock",
+         "Date de naissance":"13 ao\u00fbt 1899"
+      },
+      {
+         "Nom":"Steve McQueen",
+         "Date de naissance":"24 mars 1930"
+      },
+      {
+         "Nom":"Steve McQueen",
+         "Date de naissance":"9 octobre 1969"
+      },
+      {
+         "Nom":"Clint Eastwood",
+         "Date de naissance":"31 mai 1930"
+      },
+      {
+         "Nom":"Sergio Leone",
+         "Date de naissance":"3 janvier 1929"
+      }
+   ]
+}

@@ -1,0 +1,21 @@
+# Ebauche de la future table Film
+# A faire: ajouter les clés, normaliser les dates de naissance, séparer prénom nom
+
+Nom,Date de naissance
+Daniel Craig,22 mars 1968
+Martin Campbell,
+Sam Mendes,1er août 1965
+Rian Johnson,
+Sean Connery,25 août 1930
+Jean-Jacques Annaud,1 octobre 1943
+Christoph Waltz,
+Léa Seydoux,
+Ralph Fiennes,
+Jamie Lee Curtis,22/11/1958
+Charles Chrichton,
+James Stewart,
+Alfred Hitchcock,13 août 1899
+Steve McQueen,24 mars 1930
+Steve McQueen,9 octobre 1969
+Clint Eastwood,31 mai 1930
+Sergio Leone,3 janvier 1929
